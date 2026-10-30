@@ -1,5 +1,6 @@
 #  Hi and welcome to the official wiki for Deadly Dangers X
 Use the the blue sentences on the sidebar on the right to go to whatever you're interested in!
+
 If one is red, then that means it isn't finished yet and can't be clicked.
 .
 
