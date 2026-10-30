@@ -1,5 +1,5 @@
 #  Hi and welcome to the official wiki for Deadly Dangers X
-Use the "butto
+Use the the blue sentences on the sidebar on the right to go to whatever you're interested in!
 
 .
 
