@@ -1,6 +1,6 @@
 ### Getting Started
 * [[Home]]
-* [[Compatibility & Requirements]]
+* [[Useful info if you're worried]]
 
 ### All mobs added in the mod
 * [[Lesser Tiers]]
