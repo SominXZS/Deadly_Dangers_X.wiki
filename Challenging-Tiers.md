@@ -87,9 +87,13 @@ Their hostile nature towards Starer is fascinating. While origins of why are sti
 
 * While similar to the Demogorgon from Stranger Things. It was never intended to be, and the thought struck the creator long after its design had been decided.
 
+<br>
 
+## END OF ENTRY: Louder
 
 </details>
+
+<br>
 
 <details>
 <summary><b> Hauler</b></summary>
@@ -158,7 +162,9 @@ It is unknown how Hauler is capable of physically creating more mass in the form
 
 * It is not spawned by any other parasite. Mainly due to its own ability to summon large groups of parasites similar to bosses. But also due to its large size distracting the player and generally looking silly if a smaller boss spawned a larger minion.
 
+<br>
 
+## END OF ENTRY: Hauler
 
 </details>
 
