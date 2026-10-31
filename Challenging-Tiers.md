@@ -40,7 +40,7 @@ Their hostile nature towards Starer is fascinating. While origins of why are sti
 <br>
 
 ## Trivia:
-* Added in version 1.0.0 (the first ever)
+* Added in version 1.0.0 (the first version)
 
 * First mob added to the mod during development.
 
