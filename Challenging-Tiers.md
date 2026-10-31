@@ -31,9 +31,9 @@ To stop this, prepare to take damage and use its knockback to keep pushing it ba
 
 ## Lore:
 
-They are intelligent hunters that search for any fresh meat they can find. While normally hunting alone, they will help each other against stronger creatures. A Louder has a thin humanoid appearance, but possesses superhuman strength and long sharp claws. These claws are covered in a deadly venom which hurts even the prey even if they have an armored layer of protection. How this is possible is unknown.
+They are intelligent hunters that search for any fresh meat they can find. While normally hunting alone, they will help each other against stronger creatures. A Louder has a thin humanoid appearance, but possesses superhuman strength and long sharp claws. These claws are covered in a deadly venom which hurts the prey even if they have an armored layer of protection. How this is possible is currently unknown.
 
-Due to not having teeth, Louder minces the meat up before slowly swallowing large amounts of meat similar to a bird.
+Due to not having teeth, A Louder minces the meat up before slowly swallowing large amounts of meat similar to a bird.
 
 Their hostile nature towards Starer is fascinating. While origins of why are still unknown, they will drop everything and rush head on to violently kill each other on sight.
 
@@ -45,6 +45,8 @@ Their hostile nature towards Starer is fascinating. While origins of why are sti
 * First mob added to the mod during development.
 
 * The first mob that scared the creator during testing.
+
+* The name comes from it being loud, as simple as that.
 
 * Its design was completely remade due to losing the original model in 
 
