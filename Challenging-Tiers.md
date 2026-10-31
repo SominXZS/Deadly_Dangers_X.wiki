@@ -40,10 +40,15 @@ Their hostile nature towards Starer is fascinating. While origins of why are sti
 
 ## Trivia:
 * Added in version 1.0.0 (the first ever)
+
 * First mob added to the mod during development.
+
 * The first mob that scared the creator during testing.
+
 * Its design was completely remade due to losing the original model in 
+
 * Has probably gotten the most “stat” changes out of any mob in the mod.
+
 * While similar to the Demogorgon from Stranger Things. It was never intended to be, and the thought struck the creator long after its design had been decided.
 
 
