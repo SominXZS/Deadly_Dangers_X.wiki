@@ -11,7 +11,7 @@ Challenging mobs are generally difficult for the average player. But with either
 <img width="255" height="273" alt="Louder - mod page 2 (blockbench)" src="https://github.com/user-attachments/assets/b6a9f107-57fd-4157-9d92-87d0331c2b6a" />
 
 
-## ENTRY 1: Louder — Type: $\color{orange}{\text{Challenging tier}}$ / Normal / $\color{green}{\text{Overworld}}$ —
+## ENTRY: Louder — Type: $\color{orange}{\text{Challenging tier}}$ / Normal / $\color{green}{\text{Overworld}}$ —
 
 
 ## Strategy in game:
@@ -26,6 +26,31 @@ To stop this, prepare to take damage and use its knockback to keep pushing it ba
 
 * Bones
 * Raw louder flesh or louder claw (not both)
+
+<br>
+
+## Uncommonly spawns in:
+
+* plains
+* sunflower_plains
+* savanna
+* forest
+* old_growth_birch_forest
+* birch_forest
+* taiga
+* old_growth_spruce_taiga
+* old_growth_pine_taiga
+* sparse_jungle
+* dripstone_caves
+* windswept_hills
+* windswept_forest
+* windswept_gravelly_hills
+* meadow
+* savanna_plateau
+* windswept_savanna
+* beach
+* stony_shore
+
 
 <br>
 
@@ -48,7 +73,7 @@ Their hostile nature towards Starer is fascinating. While origins of why are sti
 
 * The name comes from it being loud, as simple as that.
 
-* Its design was completely remade due to losing the original model in 
+* Its design was completely remade due to losing the original model in version 1.4.
 
 * Has probably gotten the most “stat” changes out of any mob in the mod.
 
