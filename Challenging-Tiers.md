@@ -33,7 +33,7 @@ To stop this, prepare to take damage and use its knockback to keep pushing it ba
 ## Drops:
 
 * Bones
-* Raw louder flesh or louder claw (not both)
+* Raw louder flesh or louder claw (never both. There's a small chance to only get bones as well)
 
 <br>
 
@@ -165,6 +165,54 @@ It is unknown how Hauler is capable of physically creating more mass in the form
 <br>
 
 ## END OF ENTRY: Hauler
+
+</details>
+
+<br>
+
+<details>
+<summary><b> Infernal Louder</b></summary>
+<img width="473.70" height="262" alt="Infernal Louder 2 - wiki" src="https://github.com/user-attachments/assets/9b06dcd5-0bff-4504-9827-d40826953074" />
+
+<img width="255" height="273" alt="Infernal Louder 1 - wiki" src="https://github.com/user-attachments/assets/c0fbdaab-7a4a-47d3-8755-ac99df4b87b9" />
+
+## ENTRY: Infernal Louder — Type: $\color{orange}{\text{Challenging tier}}$ / Normal / $\color{red}{\text{Nether}}$ —
+
+
+## Strategy in game:
+
+A stronger but slower Louder dealing more damage and having more health. It's slightly higher knockback resistance and still quite fast speed makes it more dangerous than its non-infernal counterpart. It also gets stronger after haven only taken 10 damage getting the strength 1 potion effect. Due to being an infernal mob, it is also immune to fire damage.
+
+Infernal Louder acts almost identically to the standard Louder but with slower speed, meaning bows and ranged weapons work even better against it. Close combat is always an option with good enough gear, but with its very high damage and wither making it risky.
+
+<br>
+
+## Drops:
+
+* Bones
+* Cooked louder flesh or louder claws (never both)
+
+<br>
+
+## Commonly spawns in:
+
+* nether_wastes
+
+
+<br>
+
+## Lore:
+
+WIP
+
+<br>
+
+## Trivia:
+* WIP
+
+<br>
+
+## END OF ENTRY: Infernal Louder
 
 </details>
 
