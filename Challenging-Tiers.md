@@ -217,3 +217,167 @@ WIP
 </details>
 
 <br>
+
+<details>
+<summary><b> Tearer</b></summary>
+<img width="244" height="362" alt="Tearer - mod page (blockbench)" src="https://github.com/user-attachments/assets/05c6436c-7cdb-4d9f-8718-a116b80c6cd7" />
+
+<img width="250" height="362" alt="Tearer - mod page 2 (blockbench)" src="https://github.com/user-attachments/assets/8acbec38-546b-4a2c-8e48-ecd8af37ee91" />
+
+
+## ENTRY: Tearer — Type: $\color{orange}{\text{Challenging tier}}$ / Parasite / $\color{green}{\text{Overworld}}$ —
+
+
+## Strategy in game:
+
+Tearers have good KB resistance, solid speedPara and good damage. This alone isn't would make easy. If it wasn't for their "dash" ability. If the player is around 3-5 blocks near them, they will stop for second and then do a little dash towards you. This can catch you off guard and deal quite devastating damage.
+
+Due to their semi-low health, fire is a great way to kill them. Otherwise, a shield can help if they reach you.
+
+
+<br>
+
+## Drops:
+
+* Raw parasitic flesh
+
+<br>
+
+## Uncommonly spawns in:
+
+* plains
+* sunflower_plains
+* savanna
+* forest
+* birch_forest
+* flower_forest
+* old_growth_birch_forest
+* taiga
+* old_growth_spruce_taiga
+* old_growth_pine_taiga
+* jungle
+* sparse_jungle
+* stony_peaks
+* windswept_forest
+* windswept_gravelly_hills
+* windswept_hills
+* meadow
+* stony_shore
+* windswept_savanna
+* savanna_plateau
+* swamp
+* beach
+
+<br>
+
+## Lore:
+
+WIP
+
+<br>
+
+## Trivia:
+
+* WIP
+
+<br>
+
+## END OF ENTRY: Tearer
+
+</details>
+
+<br>
+
+<details>
+<summary><b> Chained</b></summary>
+<img width="188" height="290" alt="chained 2 - wiki" src="https://github.com/user-attachments/assets/b9a70416-4e1e-4ca0-b8d4-5e125717ccb1" />
+
+<img width="298" height="290" alt="chained 1 - wiki" src="https://github.com/user-attachments/assets/b6dcd497-0def-407a-a0f6-a3abf8f9261d" />
+
+## ENTRY: Chained — Type: $\color{orange}{\text{Challenging tier}}$ / Normal / $\color{red}{\text{Nether}}$ —
+
+## Strategy in game:
+
+Chained have they unique ability to "parry" player melee attacks. This means that they have a 25% chance to be healed by your attack. This does not stop your damage from being done, but it can potentially make them live way longer if they "parry" over and over. They're also fast and deal high damage with complete KB immunity which makes them very strong if they reach you.
+
+Using slow attacking, but high damage weapons can help prevent them from constantly healing. This method is also supported by the fact that even if they have a lot of armor points, they're health is pretty low. So 2-3 hits will most likely kill them.
+
+<br>
+
+## Drops:
+
+* Cursed metal pieces
+
+<br>
+
+## spawns in:
+
+* warped_forest
+* soul_sand_valley
+
+<br>
+
+## Lore:
+
+WIP
+
+<br>
+
+## Trivia:
+
+* WIP
+
+<br>
+
+## END OF ENTRY: Chained
+
+</details>
+
+<br>
+
+<details>
+<summary><b> Impaled</b></summary>
+<img width="277" height="400" alt="Impaled 2 - wiki" src="https://github.com/user-attachments/assets/f7db030a-9c71-4592-bb46-5a5c1d10fafe" />
+
+
+<img width="334" height="400" alt="Impaled 1 - wiki" src="https://github.com/user-attachments/assets/892bda9e-fa17-4918-99d2-6b5b7bf26f9d" />
+
+## ENTRY: Impaled — Type: $\color{orange}{\text{Challenging tier}}$ / Parasite / $\color{green}{\text{Overworld}}$ —
+
+## Strategy in game:
+Large, tanky and KB immune Impaled are effortlessly threatening at a first glance. They have quite long melee range and give poison to the player. Impaled are always supported by other weaker parasites that are also summoned by "Spawner V2".
+
+Take advantage of their slow range and pick off the smaller and faster parasites first. Setting the ground on fire with a flint and steel and making them walk into it is easy since they're so slow.
+
+
+<br>
+
+## Drops:
+
+* Raw parasitic flesh
+
+<br>
+
+## spawns in:
+
+Impaled can only be summoned by "Spawner V2" and not spawn naturally.
+
+<br>
+
+## Lore:
+
+WIP
+
+<br>
+
+## Trivia:
+
+* WIP
+
+<br>
+
+## END OF ENTRY: Impaled
+
+</details>
+
+<br>
