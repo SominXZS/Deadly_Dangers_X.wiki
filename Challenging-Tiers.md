@@ -18,7 +18,7 @@ Challenging mobs are generally difficult for the average player. But with either
 
 Louders disable the shield when hitting the player and give them the wither effect no matter what. This combined with their speed, makes them difficult in a 1 vs 1.
 
-To stop this, prepare to take damage and use its knockback to keep pushing it back until it dies. If needed, run away and eat to not die by wither.
+To stop this, prepare to take damage and use its knockback to keep pushing it back until it dies. If needed, run away and eat to not die by wither. A bow works fine otherwise.
 
 <br>
 
