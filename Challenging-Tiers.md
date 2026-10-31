@@ -22,7 +22,7 @@ To stop this, prepare to take damage and use its knockback to keep pushing it ba
 
 <br>
 
-### Drops:
+## Drops:
 
 Always bones and either raw louder flesh or louder claws
 
