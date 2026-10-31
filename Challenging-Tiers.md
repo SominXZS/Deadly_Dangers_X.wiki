@@ -97,21 +97,21 @@ Their hostile nature towards Starer is fascinating. While origins of why are sti
 
 <img width="350" height="350" alt="Hauler2_curseforge" src="https://github.com/user-attachments/assets/1cc277a7-0373-4a3d-a797-810f1aaa1d29" />
 
-## ENTRY: Louder — Type: $\color{orange}{\text{Challenging tier}}$ / Normal / $\color{green}{\text{Overworld}}$ —
+## ENTRY: Hauler — Type: $\color{orange}{\text{Challenging tier}}$ / Parasite / $\color{green}{\text{Overworld}}$ —
 
 
 ## Strategy in game:
 
-Louders disable the shield when hitting the player and give them the wither effect no matter what. This combined with their speed, makes them difficult in a 1 vs 1.
+Haulers are big and slow and somewhat tanky. But their real strength is their ability to summon weaker minions to kill you.
 
-To stop this, prepare to take damage and use its knockback to keep pushing it back until it dies. If needed, run away and eat to not die by wither. A bow works fine otherwise.
+As with most parasites, fire is a great way to deal with them. Against Hauler, fire deals okay damage. But, it's an effective way to deal with the fodder parasites it spawns.
+
 
 <br>
 
 ## Drops:
 
-* Bones
-* Raw louder flesh or louder claw (not both)
+N/A
 
 <br>
 
@@ -121,49 +121,42 @@ To stop this, prepare to take damage and use its knockback to keep pushing it ba
 * sunflower_plains
 * savanna
 * forest
-* old_growth_birch_forest
 * birch_forest
+* flower_forest
 * taiga
+* old_growth_birch_forest
 * old_growth_spruce_taiga
 * old_growth_pine_taiga
+* jungle
 * sparse_jungle
 * dripstone_caves
+* stony_peaks
 * windswept_hills
 * windswept_forest
 * windswept_gravelly_hills
 * meadow
+* stony_shore
 * savanna_plateau
 * windswept_savanna
+* swamp
 * beach
-* stony_shore
 
 
 <br>
 
 ## Lore:
+Haulers main objective is to spread the parasitic infection. It does this by exploding its sacks it carries that are filled with other parasitic creatures.
 
-They are intelligent hunters that search for any fresh meat they can find. While normally hunting alone, they will help each other against stronger creatures. A Louder has a thin humanoid appearance, but possesses superhuman strength and long sharp claws. These claws are covered in a deadly venom which hurts the prey even if they have an armored layer of protection. How this is possible is currently unknown.
-
-Due to not having teeth, A Louder minces the meat up before slowly swallowing large amounts of meat similar to a bird.
-
-Their hostile nature towards Starer is fascinating. While origins of why are still unknown, they will drop everything and rush head on to violently kill each other on sight.
+It is unknown how Hauler is capable of physically creating more mass in the form of the parasitic creatures. As it can “birth” tens of them in less than a minute. While these parasites are smaller, it still defies logic and nature.
 
 <br>
 
 ## Trivia:
-* Added in version 1.0.0 (the first version)
+* Hauler was the first “summoner” type of mob.
 
-* First mob added to the mod during development.
+* Its mechanic was completely remade throughout the updates. It originally only spawned 1 to 2 Pesters every single time a player hit it. Now, it relies on a timer to summon a couple different parasites including Pesters instead.
 
-* The first mob that scared the creator during testing.
-
-* The name comes from it being loud, as simple as that.
-
-* Its design was completely remade due to losing the original model in version 1.4.
-
-* Has probably gotten the most “stat” changes out of any mob in the mod.
-
-* While similar to the Demogorgon from Stranger Things. It was never intended to be, and the thought struck the creator long after its design had been decided.
+* It is not spawned by any other parasite. Mainly due to its own ability to summon large groups of parasites similar to bosses. But also due to its large size distracting the player and generally looking silly if a smaller boss spawned a larger minion.
 
 
 
