@@ -3,9 +3,9 @@
 * [[Useful info if you're worried]]
 
 ### All mobs added in the mod
-* [[Lesser Tier]]
-* [[Challenging Tier]]
-* [[Elite Tier]]
+* [[Lesser Tiers]]
+* [[Challenging Tiers]]
+* [[Elite Tiers]]
 * [[The Bosses]]
 
 ### All weapons and items
