@@ -13,3 +13,5 @@ If one is red, then that means it isn't finished yet and can't be clicked.
 
 
 ## If you don't find anything here, then the Curseforge description probably has it.
+
+Otherwise feel free to ask questions on the mod's comment section on curseforge.
