@@ -11,3 +11,7 @@
 ### All weapons and items
 * [[Weapons & Tools]]
 * [[Crafting Items & Food]]
+
+### Credits & Respect
+* [[Credits for the mod]]
+* [[Special thanks to these people!]]
