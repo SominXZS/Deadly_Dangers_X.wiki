@@ -1,14 +1,6 @@
 # All mobs in the Challenging difficulty tier
 Challenging mobs are generally difficult for the average player. But with either iron or diamond armor you can handle them if you just focus.
 
-* A common mob spawns almost as often as a zombie.
-
-* Uncommon mobs roughly spawn half as often as common ones do, but still aren't hard to find.
-
-* Rare mobs spawn kind of as much as endermen do in the overworld for reference.
-
-* Bosses are often really rare where days can pass before you see one.
-
 ### Click on a mob's name to learn about them!
 
 ## The List begins here:
