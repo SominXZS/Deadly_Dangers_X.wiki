@@ -1,4 +1,4 @@
-# Lesser Tier Mobs
+# All mobs in the Lesser difficulty tier
 
 Lesser mobs are weak. No armor or iron needed at best. Of course this doesn't mean that they're harmless. If you severely underestimate them, there's multiple or you're unexperienced they can easily kill you.
 
