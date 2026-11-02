@@ -1,5 +1,5 @@
 # All mobs in the Elite difficulty tier
-Elite mobs are very strong and can easily kill unexperienced players. Either its high stats or their "gimmicks" that cause trouble. For a straight up melee 1 vs 1, diamond is the minimum for most Elite mobs.
+Elite mobs are very strong and can easily kill unexperienced players. Either its high stats or their "gimmicks" that cause you trouble. For a straight up melee 1 vs 1, diamond is the minimum for most Elite mobs.
 
 ### Click on a mob's name to learn about them!
 
@@ -16,71 +16,37 @@ Elite mobs are very strong and can easily kill unexperienced players. Either its
 
 
 ## Strategy in game:
+The Ghoul is very strong and aggressive. When it hits you, it knocks you back and gives you the "stunned" effect which briefly halts your movement. Its KB immunity combined with high health and damage can kill you with full diamond armor in less than 5 seconds.
 
+Avoid fighting it head on. The Ghoul is large and loud so its impossible to lose track of it, use this to your advantage and kill with ranged weapons instead.
 
 
 <br>
 
 ## Drops:
 
-* Bones
-* Raw louder flesh or louder claw (never both. There's a small chance to only get bones as well)
+N/A
 
 <br>
 
 ## Uncommonly spawns in:
 
-* plains
-* sunflower_plains
-* savanna
-* forest
-* old_growth_birch_forest
-* birch_forest
-* taiga
-* old_growth_spruce_taiga
-* old_growth_pine_taiga
-* sparse_jungle
-* dripstone_caves
-* windswept_hills
-* windswept_forest
-* windswept_gravelly_hills
-* meadow
-* savanna_plateau
-* windswept_savanna
-* beach
-* stony_shore
-
+* WIP
 
 <br>
 
 ## Lore:
 
-They are intelligent hunters that search for any fresh meat they can find. While normally hunting alone, they will help each other against stronger creatures. A Louder has a thin humanoid appearance, but possesses superhuman strength and long sharp claws. These claws are covered in a deadly venom which hurts the prey even if they have an armored layer of protection. How this is possible is currently unknown.
-
-Due to not having teeth, A Louder minces the meat up before slowly swallowing large amounts of meat similar to a bird.
-
-Their hostile nature towards Starer is fascinating. While origins of why are still unknown, they will drop everything and rush head on to violently kill each other on sight.
+WIP
 
 <br>
 
 ## Trivia:
-* Added in version 1.0.0 (the first version)
-
-* First mob added to the mod during development.
-
-* The first mob that scared the creator during testing.
-
-* The name comes from it being loud, as simple as that.
-
-* Its design was completely remade due to losing the original model in version 1.4.
-
-* Has probably gotten the most “stat” changes out of any mob in the mod.
-
-* While similar to the Demogorgon from Stranger Things. It was never intended to be, and the thought struck the creator long after its design had been decided.
+* WIP
 
 <br>
 
-## END OF ENTRY: Louder
+## END OF ENTRY: The Ghoul
 
 </details>
 
