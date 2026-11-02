@@ -29,7 +29,7 @@ N/A
 
 <br>
 
-## spawns in:
+## Spawns in:
 
 * snowy_taiga
 * jagged_peaks
