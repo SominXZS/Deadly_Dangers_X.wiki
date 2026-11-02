@@ -89,3 +89,51 @@ It was only after "God" had left that Starer and Louder started becoming hostile
 </details>
 
 <br>
+
+<details>
+<summary><b> Rusher</b></summary>
+<img width="194" height="300" alt="rusher 1 - wiki" src="https://github.com/user-attachments/assets/7632c2cb-c45c-4419-bba7-102ab7f03de6" />
+
+<img width="189" height="300" alt="rusher 2 - wiki" src="https://github.com/user-attachments/assets/12c6793b-9b19-426b-ad09-55716263000e" />
+
+## ENTRY: Rusher — Type: $\color{Yellow}{\text{Lesser tier}}$ / Normal / $\color{red}{\text{Nether}}$ —
+
+
+## Strategy in game:
+Rushers are very fast and quiet so they can sneak up on you. If they hit you they give you weakness as well. While not too strong by themselves, they can help distract you against stronger enemies.
+
+They have a huge weakness. Simply hitting them makes them get slowness for a short moment, this lets you kill them easily. If they're supported by multiple mobs, killing them first can be useful as they're often the fastest enemy around.
+
+<br>
+
+## Drops:
+
+* Cursed metal pieces
+
+<br>
+
+## Spawns in:
+
+* soul_sand_valley
+* basalt_deltas
+
+<br>
+
+## Lore:
+Rushers are three souls trapped into one body. The souls were originally in the soul sand valleys, but they were plucked out and stuffed into a singular wither skeleton. The souls and the wither skeleton host combined into a creature with a bone-like exoskeleton that still had organs. The three minds all went insane in their own way. One felt sadness and agony, the other shock and fear. With the last one feeling such panic that it started laughing as a defense mechanism. Eventually every single last breath in their lungs was used up screaming until their lungs shriveled up. The rest of their organs slowly broke from too much stress.
+
+<br>
+
+## Trivia:
+* Rusher went through a lot of changes throughout the years, originally being way harder than its today. But due to it being more annoying than fun, it has gotten severely nerfed into the version it is today.
+
+* Its death animation is a nod to JJK (Jujutsu Kaisen).
+
+
+<br>
+
+## END OF ENTRY: Rusher
+
+</details>
+
+<br>
