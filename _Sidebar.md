@@ -4,7 +4,7 @@
 * [[Lore/Backstory]]
 
 ### All mobs added in the mod
-* [[Lesser Tiers]]
+* [[Lesser Tier]]
 * [[Challenging Tiers]]
 * [[Elite Tiers]]
 * [[The Bosses]]
