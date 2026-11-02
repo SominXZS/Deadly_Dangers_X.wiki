@@ -29,7 +29,7 @@ To stop this, prepare to take damage and use its knockback to keep pushing it ba
 
 <br>
 
-## Uncommonly spawns in:
+## Spawns in:
 
 * plains
 * sunflower_plains
@@ -111,7 +111,7 @@ N/A
 
 <br>
 
-## Uncommonly spawns in:
+## Spawns in:
 
 * plains
 * sunflower_plains
@@ -186,7 +186,7 @@ Infernal Louder acts almost identically to the standard Louder but with slower s
 
 <br>
 
-## Commonly spawns in:
+## Spawns in:
 
 * nether_wastes
 
@@ -235,7 +235,7 @@ Due to their semi-low health, fire is a great way to kill them. Otherwise, a shi
 
 <br>
 
-## Uncommonly spawns in:
+## Spawns in:
 
 * plains
 * sunflower_plains
@@ -302,7 +302,7 @@ Using slow attacking, but high damage weapons can help prevent them from constan
 
 <br>
 
-## spawns in:
+## Spawns in:
 
 * warped_forest
 * soul_sand_valley
@@ -350,7 +350,7 @@ Take advantage of their slow range and pick off the smaller and faster parasites
 
 <br>
 
-## spawns in:
+## Spawns in:
 
 Impaled can only be summoned by "Spawner V2" and not spawn naturally.
 
