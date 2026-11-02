@@ -63,3 +63,61 @@ However, since the corpse was buried in snow. This "reanimation" process was not
 </details>
 
 <br>
+
+<details>
+<summary><b> Minemachine</b></summary>
+<img width="234" height="300" alt="minemachine 1 - wiki" src="https://github.com/user-attachments/assets/ecb081d9-02c6-41dc-a4f7-a34e70c6f91d" />
+
+<img width="238" height="400" alt="minemachine 2 - wiki" src="https://github.com/user-attachments/assets/80dd29c3-8d38-4142-886b-a80e3aee6458" />
+
+## ENTRY: Minemachine — Type: $\color{red}{\text{Elite tier}}$ / Normal / $\color{red}{\text{Nether}}$ —
+
+
+## Strategy in game:
+Minemachine are monsters in combat. They have it all, they're fast, strong, have KB immunity and are very tanky. After every kill, they replenish their health back to max. But their strongest ability is their gravity claw they use to pull you towards them every few seconds. This makes it very hard to run away and heal.
+
+Shields are highly recommended as even if Minemachines are strong, they can't do anything against a shield. Be aware though that they can break one fairly quickly. Using fast attacking weapons with solid damage is better than slow high damage dealing weapons. Since you're going to be up close, unable to run away, out damaging them usually leads to them dying. Still, this is no easy task.
+
+<br>
+
+## Drops:
+
+* Iron ingots
+* Cursed metal ingots
+
+<br>
+
+## Spawns in:
+
+* Nether wastes
+
+<br>
+
+## Lore:
+In a desperate attempt to fight back against "God". Humanity made the "Minemachine". A repurposed mining machine without the ability to fight was reprogrammed into a war machine. At first, it worked wonderfully. The thick metal plating, heavy build and powerful weapons let it cut through creatures without sustaining any major damage. And because there were so many of these "pre-war" machines around, reprogramming and rewiring them was no problem.
+
+The problem was that humanity could not keep up with "God's" demand. More and even stronger creatures were created which were able damage or even destroy entire Minemachines. With time humanity's numbers dwindled rapidly which caused global panic and dire decisions to be made. One of these mistakes was using parts from Minemachines that had been damaged from combat. The newly made Minemachines were faulty and highly ineffective, they had trouble deciding their target which lead to them killing humans out on the front lines. This "tracking" problem was so severe that they even ignored their target and searched aimlessly while the creatures killed their creators.
+
+The other bad decision was to let them use blood and flesh as a fuel source. It was a decision made in the last weeks of humanity's existence, and it ended up being their last. The Minemachines started turning on creators and killing the ones they were meant to protect. Was it because of fear that they lashed out or did they somehow develop hate towards their superiors who sent them out to die? The question was never answered as there were no ones to answer it in time.
+
+
+<br>
+
+## Trivia:
+* The "Minemachine" is obviously referencing the "Swordmachine" from the game ULTRAKILL. It was made because the creator loved the game and wanted to show their respect to it and the creators.
+
+* Its entire lore and story was made up in one sitting while writing this. Luckily the lore went very hard.
+
+* Most things with the Minemachine were created without any ideas or sketches beforehand. This includes the name, the "gravity claw" mechanic, its lore and basically its entire design. But the creator is extremely proud and happy with the results.
+
+* Before being repurposed the "Minemachines" used their claw to pull out minerals that were scattered and hard for it to collect. It also ran on coal itself dug out.
+
+
+<br>
+
+## END OF ENTRY: Minemachine
+
+</details>
+
+<br>
+
