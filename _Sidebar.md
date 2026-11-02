@@ -1,6 +1,7 @@
 ### Getting Started
 * [[Home]]
 * [[Useful info if you're worried]]
+* [[Lore/Backstory]]
 
 ### All mobs added in the mod
 * [[Lesser Tiers]]
