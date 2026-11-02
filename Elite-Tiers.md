@@ -29,20 +29,32 @@ N/A
 
 <br>
 
-## Uncommonly spawns in:
+## spawns in:
 
-* WIP
+* snowy_taiga
+* jagged_peaks
+* frozen_peaks
+* grove
 
 <br>
 
 ## Lore:
 
-WIP
+Using the corpse of a recently deceased human and burying it in snow "God" created the first "Ghoul". Since they used a corpse that had only been dead for a short moment, the brain activity still remained. The results however was a mindless killing machine. It aggressively chased after everything it could find to slaughter it, including other creations he had made. "God" found this terrifying behavior amusing and kept doing it until "The Ghoul" became one of their favorite creations.
+
+However, since the corpse was buried in snow. This "reanimation" process was not possible without a cold area with large amounts of snow.
 
 <br>
 
 ## Trivia:
-* WIP
+* Was the strongest mob in the mod for a while and that image has stuck with the creator.
+
+* The fact that most other mobs attack it comes from its original status as the strongest. Also because most mobs would die without putting up a fight if the Ghoul attacked them first. It is also a “running joke” that everyone hates The Ghoul although it's not important to the story.
+
+* It is one of if not the least intelligent mobs in the mod, “lore-wise”.
+
+* The creator is too lazy to fix its glitchy texture. But, there’s also some nostalgia keeping it that way.
+
 
 <br>
 
