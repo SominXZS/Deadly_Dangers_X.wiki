@@ -76,7 +76,7 @@ However, since the corpse was buried in snow. This "reanimation" process was not
 ## Strategy in game:
 Minemachine are monsters in combat. They have it all, they're fast, strong, have KB immunity and are very tanky. After every kill, they replenish their health back to max. But their strongest ability is their gravity claw they use to pull you towards them every few seconds. This makes it very hard to run away and heal.
 
-Shields are highly recommended as even if Minemachines are strong, they can't do anything against a shield. Be aware though that they can break one fairly quickly. Using fast attacking weapons with solid damage is better than slow high damage dealing weapons. Since you're going to be up close, unable to run away, out damaging them usually leads to them dying. Still, this is no easy task.
+Shields are highly recommended as even if Minemachines are strong, they can't do anything against a shield. Be aware though that they can break one fairly quickly. Using fast attacking weapons with solid damage is better than slow high damage dealing weapons. Since you're going to be up close, unable to run away, out damaging them while brushing of the hits can lead to them dying first. Still, this is no easy task.
 
 <br>
 
