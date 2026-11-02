@@ -1,6 +1,10 @@
 # Lesser Tier Mobs
 
-Click a mob's name to see info about them!
+Lesser mobs are weak. No armor or iron needed at best. Of course this doesn't mean that they're harmless. If you severely underestimate them, there's multiple or you're unexperienced they can easily kill you.
+
+### Click on a mob's name to learn about them!
+
+## The List begins here:
 
 <details>
 <summary><b> Louder</b></summary>
