@@ -137,3 +137,86 @@ Rushers are three souls trapped into one body. The souls were originally in the 
 </details>
 
 <br>
+
+<details>
+<summary><b> Pester</b></summary>
+<img width="400" height="242" alt="pester - mod page 2" src="https://github.com/user-attachments/assets/bdb4283f-26f0-49ae-ac00-37bd794fe8a9" />
+
+<img width="359" height="296" alt="pester - mod page" src="https://github.com/user-attachments/assets/0e49d667-15ce-488d-8674-99e93dc8d4e2" />
+
+## ENTRY: Pester — Type: $\color{Yellow}{\text{Lesser tier}}$ / Normal / $\color{green}{\text{Overworld}}$ —
+
+
+## Strategy in game:
+Pesters are the weakest mob in the game and killing one is easy. But in swarms they can easily overwhelm you and potentially kill you if you don’t have good enough armor.
+
+The solution? Fire, it kills them in seconds.
+
+<br>
+
+## Drops:
+* Raw pester leg
+
+
+
+<br>
+
+## Spawns in:
+* plains
+* sunflower_plains
+* savanna
+* forest
+* birch_forest
+* flower_forest
+* taiga
+* old_growth_birch_forest
+* old_growth_spruce_taiga
+* old_growth_pine_taiga
+* jungle
+* sparse_jungle
+* dripstone_caves
+* stony_peaks
+* windswept_hills
+* windswept_forest
+* windswept_gravelly_hills
+* meadow
+* savanna_plateau
+* windswept_savanna
+* swamp
+* beach
+* stony_shore
+
+
+<br>
+
+## Lore:
+Pesters were created to hinder humanity's food supply. They were designed to infiltrate human bases and kill the food supplies instead of fighting on the front lines. Pesters did of course still try to kill humans since 2 or more were enough to kill the unarmed humans hiding inside their bases.
+
+Pesters have the terrifying ability to evolve after having killing. This was a huge problem in the early stages of the war against "God". As not only were Pesters stealthy and fast enough to take out multiple armed soldiers in tight spaces. After having killed humans, they would grow stronger and have an easier time to take over the protected bases from the inside.
+
+Humanity never found a proper way to prevent this infiltration problem. If they built their bases with less entrances, for example inside the sides of mountains or caves. Stronger creatures could easily wipe the entire base out 
+
+<br>
+
+## Trivia:
+* The smallest mob in the mod.
+
+* One of the few mobs that can evolve into a stronger mob.
+
+* The first parasitic mob developed for the mod.
+
+* Like most other parasites, fire deals more damage to them.
+
+* The name comes from being a pest to deal with.
+
+* They originally had an even smaller hitbox, but it was changed for being simply too frustrating to fight ruining the fun.
+
+
+
+<br>
+
+## END OF ENTRY: Pester
+
+</details>
+
+<br>
