@@ -278,3 +278,74 @@ After "God" had won, he stopped stuffing the souls inside "occupied" bodies, ins
 </details>
 
 <br>
+
+<details>
+<summary><b> Chomper</b></summary>
+<img width="181" height="300" alt="Chomper - mod page" src="https://github.com/user-attachments/assets/d783d29c-8261-49c9-b641-f309b3edb429" />
+
+<img width="180" height="300" alt="Chomper - mod page 2" src="https://github.com/user-attachments/assets/049e45cc-1396-4a49-89e8-950262c40680" />
+
+## ENTRY: Wraith — Type: $\color{Yellow}{\text{Lesser tier}}$ / Normal / $\color{red}{\text{Nether}}$ —
+
+
+## Strategy in game:
+Chompers have barely any health, but this is intentional. Because when you kill them, they explode and spawn 2 child Chomplings to fight for it. Chompers will also die after hitting the player, meaning that they can surprise you with stronger enemies out of nowhere.
+
+To stop this, shooting it with an arrow makes it spawn one pester instead.
+
+<br>
+
+## Drops:
+N/A
+
+
+
+<br>
+
+## Spawns in:
+* windswept_hills
+* windswept_gravelly_hills
+* forest
+* flower_forest
+* taiga
+* old_growth_pine_taiga
+* old_growth_spruce_taiga
+* birch_forest
+* old_growth_birch_forest
+* dark_forest
+* jungle
+* sparse_jungle
+* swamp
+* plains
+* sunflower_plains
+* savanna
+* savanna_plateau
+* windswept_savanna
+* dripstone_caves
+* lush_caves
+
+<br>
+
+## Lore:
+Chompers are in constant pain. They body is too heavy for them to run. Their lungs too weak to breath properly and their muscles too weak to fight. They wait day in day out for a human to kill them. Why they don't let other creatures kill them is unknown.
+
+The origins of Chompers are completely unknown. And unfortunately due to their very weak bodies they were never a big enough threat to do research about.
+
+<br>
+
+## Trivia:
+* A Pester being spawned instead when Chompers are killed by an arrow was originally an old placeholder thing as I didn't have any ideas for what should happen instead. But the idea of countering them with arrows was always the plan.
+
+* Chomper was the first mob added that was inspired by the "Red Chompers" from the horror survival game "Darkwood". Although they don't use any sounds from the game, their design used inspiration.
+
+* The creator loves them.
+
+
+
+<br>
+
+## END OF ENTRY: Chomper
+
+</details>
+
+<br>
