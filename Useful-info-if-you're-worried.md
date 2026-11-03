@@ -32,13 +32,13 @@
 
 ## The mod features 4 different tiers of mobs based on how difficult they are to fight
 
-### $\color{yellow}{\text{Lesser tier}}$ : Weak mobs, usually not that difficult when alone.
+## $\color{yellow}{\text{Lesser tier}}$ : Weak mobs, usually not that difficult when alone.
 
-### $\color{orange}{\text{Challenging tier}}$ : Moderate level, can kill you if you're not careful.
+## $\color{orange}{\text{Challenging tier}}$ : Moderate level, can kill you if you're not careful.
 
-### $\color{red}{\text{Elite tier}}$ : Very dangerous enemies, some could be called mini-bosses.
+## $\color{red}{\text{Elite tier}}$ : Very dangerous enemies, some could be called mini-bosses.
 
-### $\color{purple}{\text{Boss tier}}$ : The bosses of the mod, by far the most difficult mobs.
+## $\color{purple}{\text{Boss tier}}$ : The bosses of the mod, by far the most difficult mobs.
 
 </div>
 
