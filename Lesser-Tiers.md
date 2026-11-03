@@ -233,6 +233,8 @@ Humanity never found a proper way to prevent this infiltration problem. If they 
 ## Strategy in game:
 Wraith deal the "dread" effect when hitting the player which is quite dangerous. When close to the player, they give them the darkness effect making it harder to run away and can often confuse the player. Other than that though, they're quite weak.
 
+Even if they're immune to arrows, a player can still easily kill them with a standard melee weapon.
+
 <br>
 
 ## Drops:
