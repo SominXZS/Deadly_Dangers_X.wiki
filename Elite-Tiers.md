@@ -176,3 +176,47 @@ The other bad decision was to let them use blood and flesh as a fuel source. It 
 
 <br>
 
+<details>
+<summary><b> Adult Chompling</b></summary>
+<img width="472" height="300" alt="chompling adult - wiki 2" src="https://github.com/user-attachments/assets/55f05fc0-1be4-46c0-be16-3ea06f48ae27" />
+
+<img width="423" height="400" alt="chompling adult - wiki 1" src="https://github.com/user-attachments/assets/35a520dd-4062-4dac-8722-e9c0e2dc1f7f" />
+
+## ENTRY: Adult Chompling — Type: $\color{red}{\text{Elite tier}}$ / Normal / $\color{green}{\text{Overworld}}$ —
+
+
+## Strategy in game:
+Adult Chomplings are way stronger than their child counterpart and are quite a lot stronger than you'd guess. Like their child counterpart they have the ability to leap towards the player, this makes them very unpredictable in a fight. They can also disable the player's shield for a short time. This combined with high stats makes them hard to fight.  They are still quite fast compared to the child version, but can now walk up 1 block high slopes really quickly.
+
+Generally considered a difficult enemy, but they have no immunity to arrows or fire. Arrows is better though as neither chompling variants are weak to fire. While using a bow be aware when trying to gain distance.
+
+<br>
+
+## Drops:
+
+
+<br>
+
+## Spawns in:
+
+
+
+<br>
+
+## Lore:
+
+
+
+<br>
+
+## Trivia:
+
+
+<br>
+
+## END OF ENTRY: Adult Chompling
+
+</details>
+
+<br>
+
