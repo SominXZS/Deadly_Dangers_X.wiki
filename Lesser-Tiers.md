@@ -220,3 +220,59 @@ Humanity never found a proper way to prevent this infiltration problem. If they 
 </details>
 
 <br>
+
+<details>
+<summary><b> Wraith</b></summary>
+<img width="263" height="300" alt="Wraith 2 - wiki" src="https://github.com/user-attachments/assets/f7dc5386-0fba-4c42-9821-f20c1c127423" />
+
+<img width="391" height="250" alt="Wraith 1 - wiki" src="https://github.com/user-attachments/assets/5ee4458b-1e50-4c8a-9269-3e3a47330d11" />
+
+## ENTRY: Wraith — Type: $\color{Yellow}{\text{Lesser tier}}$ / Normal / $\color{red}{\text{Nether}}$ —
+
+
+## Strategy in game:
+Wraith deal the "dread" effect when hitting the player which is quite dangerous. When close to the player, they give them the darkness effect making it harder to run away and can often confuse the player. Other than that though, they're quite weak.
+
+<br>
+
+## Drops:
+* Phantom Membrane
+* Wraith Cloth
+
+
+
+<br>
+
+## Spawns in:
+* soul_sand_valley
+* crimson_forest
+
+Wraith can also spawn when the player kills most types of hostile mobs, although very rarely.
+
+<br>
+
+## Lore:
+During the war against "God", any and all humans that died got turned into Wraiths. The soul of the human was sent to hell where they burned and melted until eventually being stuffed inside a living creature that already had a soul. They were trapped, unable to move or speak and could only watch someone else's life.
+
+Once the body was destroyed however, the trapped wraith could escape. But their soul had been corrupted by that point, leaving only an aggressive ghostly monster.
+
+After "God" had won, he stopped stuffing the souls inside "occupied" bodies, instead letting them suffer in hell for all eternity as he went to sleep.
+
+<br>
+
+## Trivia:
+* The reason Wraiths can still spawn from killing mobs "lore-wise" is because there are a lot of human souls still trapped inside bodies since the war.
+
+* The creator is quite proud of the Wraith's death animations as at the time it was complicated to do.
+
+* Killing Wraiths is necessary to craft the cursed weapons, since the cursed handle requires them.
+
+
+
+<br>
+
+## END OF ENTRY: Wraith
+
+</details>
+
+<br>
