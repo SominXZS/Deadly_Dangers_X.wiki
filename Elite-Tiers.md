@@ -180,7 +180,7 @@ The other bad decision was to let them use blood and flesh as a fuel source. It 
 <summary><b> Adult Chompling</b></summary>
 <img width="472" height="300" alt="chompling adult - wiki 2" src="https://github.com/user-attachments/assets/55f05fc0-1be4-46c0-be16-3ea06f48ae27" />
 
-<img width="423" height="400" alt="chompling adult - wiki 1" src="https://github.com/user-attachments/assets/35a520dd-4062-4dac-8722-e9c0e2dc1f7f" />
+<img width="370" height="350" alt="chompling adult - wiki 1" src="https://github.com/user-attachments/assets/35a520dd-4062-4dac-8722-e9c0e2dc1f7f" />
 
 ## ENTRY: Adult Chompling — Type: $\color{red}{\text{Elite tier}}$ / Normal / $\color{green}{\text{Overworld}}$ —
 
