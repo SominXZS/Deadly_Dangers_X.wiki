@@ -5,6 +5,8 @@ Use the the blue sentences on the sidebar on the right to go to whatever you're 
 
 If one is red, then that means it isn't finished yet and can't be clicked.
 
+The mod does include lore but it doesn't affect the gameplay at all, instead just a fun thing and not necessary to read at all.
+
 </div>
 
 <br>
