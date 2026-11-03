@@ -98,13 +98,18 @@ Glarers have one huge weakness, their slow speed. Utilize it to your best abilit
 <br>
 
 ## Lore:
+During the war against "God" a lot humans fled to the now desolate end dimension to hide. For a time it was peaceful. The Dragon had been killed long ago and the endermen weren't hard to deal with. Until they were found.
 
-
+As a punishment, "God" created the Glarer to wreck havoc on the peaceful end dimension. It was bigger, stronger and better than the Starer in pretty much every way. And they proved highly useful, killing hundreds of humans without even one Glarer dying.
 
 <br>
 
 ## Trivia:
+* Was the only end dimension mob for years.
 
+* During early testing, it was often just as strong as The Ghoul whenever they fought 1 vs 1. Sometimes, Glarer won and sometimes the opposite. This was fitting at the time as both mobs were the "strongest" back in the day and kind of set the baseline for an "Elite" mob purely based on stats.
+
+* Glarer is related to Starer, and they have great respect for their smaller and older relative.
 
 <br>
 
