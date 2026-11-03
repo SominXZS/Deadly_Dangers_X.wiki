@@ -65,6 +65,56 @@ However, since the corpse was buried in snow. This "reanimation" process was not
 <br>
 
 <details>
+<summary><b> Glarer</b></summary>
+<img width="315" height="300" alt="Glarer - mod page" src="https://github.com/user-attachments/assets/873e6cc4-474c-4f18-b4b4-0c7f479130cd" />
+
+
+<img width="162" height="350" alt="Glarer - mod page 2" src="https://github.com/user-attachments/assets/4cc47105-5562-47d2-881b-0b24fa6a8e40" />
+
+## ENTRY: Glarer — Type: $\color{red}{\text{Elite tier}}$ / Normal / $\color{purple}{\text{The End}}$ —
+
+## Strategy in game:
+Glarer is very tanky and has KB immunity. But its greatest asset is its ridiculous strength. As Glarer takes more and more damage, it will get higher and higher damage. They are also immune to arrows and fire, and can disable the shield when hitting the player.
+
+Glarers have one huge weakness, their slow speed. Utilize it to your best ability. Since bows won't work, using the Halberd is viable since it has long melee range.
+
+
+<br>
+
+## Drops:
+
+* Glowing eye
+
+<br>
+
+## Spawns in:
+
+* the_end
+* end_barrens
+* end_highlands
+* end_midlands
+* small_end_islands
+
+<br>
+
+## Lore:
+
+
+
+<br>
+
+## Trivia:
+
+
+<br>
+
+## END OF ENTRY: Glarer
+
+</details>
+
+<br>
+
+<details>
 <summary><b> Minemachine</b></summary>
 <img width="234" height="300" alt="minemachine 1 - wiki" src="https://github.com/user-attachments/assets/ecb081d9-02c6-41dc-a4f7-a34e70c6f91d" />
 
