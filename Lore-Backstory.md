@@ -14,4 +14,4 @@ _Creatures never before seen were born during the following days._
 
 _They slaughtered humanity, one after another._
 
-_"God" made sure that nothing would disturb him again, placing a lock between him and the world before going to sleep._
+_"God" made sure that nothing would disturb them again, placing a lock between him and the world before going to sleep._
