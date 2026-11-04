@@ -45,4 +45,4 @@
 <br>
 <br>
 
-# Note: Everything in the mod including the story is purely a work of fiction. any and all connections (outside of homages and tributes explicitly stated) to the real world are not intentional. Nothing is meant to insult, hurt or be connected to anything from the real world. It is a silly project I love, meant to be enjoyed nothing else.
+## Note: Everything in the mod including the story is purely a work of fiction. any and all connections (outside of homages and tributes explicitly stated) to the real world are not intentional. Nothing is meant to insult, hurt or be connected to anything from the real world. It is a silly project I love, meant to be enjoyed nothing else.
