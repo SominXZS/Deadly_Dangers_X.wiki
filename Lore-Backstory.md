@@ -1,4 +1,4 @@
-_Humans once thrived on earth. They built large structures, complex machinery and dominated the food chain like nothing ever had._
+_Humans once thrived on earth. They built large structures, complex machinery and existed outside of the natural food chain. They were unstoppable._
 
 _But curiosity led them to their doom. They managed to awaken something that was sleeping in their strive to learn and grow._
 
