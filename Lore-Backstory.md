@@ -10,8 +10,14 @@ _They were not happy._
 
 _They decided to have some fun with humanity as a twisted sort of punishment._
 
-_Creatures never before seen were born during the following days._
+_"God" created an army of never before seen creatures to wipe out all of humanity._
 
-_They slaughtered humanity, one after another._
+_Humanity did not give up or let themselves be trampled by the army of "God"._
 
-_"God" made sure that nothing would disturb them again, placing a lock between him and the world before going to sleep._
+_Humanity declared it as the "War against God"._
+
+_While both sides had their ups and downs, humanity could not compete and eventually lost the war._
+
+_"God" made sure that nothing would disturb him again, placing a lock between him and the world before going to sleep._
+
+_Until. You appear._
