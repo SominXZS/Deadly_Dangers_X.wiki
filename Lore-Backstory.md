@@ -1,6 +1,6 @@
 _Humans once thrived on earth. They built large structures, complex machinery and existed outside of the natural food chain. They were unstoppable._
 
-_But curiosity led them to their doom. They managed to awaken something that was sleeping in their strive to learn and grow._
+_But curiosity led them to their doom. Humanity had awaken something that had slept for ages._
 
 _The newly awoken creature introduced itself as "God"._
 
@@ -12,7 +12,7 @@ _They decided to have some fun with humanity as a twisted sort of punishment._
 
 _"God" created an army of never before seen creatures to wipe out all of humanity._
 
-_Humanity did not give up or let themselves be trampled by the army of "God"._
+_Humanity did not take it lightly and were never going to let themselves be trampled by the army of "God"._
 
 _Humanity declared it as the "War against God"._
 
