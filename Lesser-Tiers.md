@@ -334,7 +334,7 @@ The origins of Chompers are completely unknown. And unfortunately due to their v
 <br>
 
 ## Trivia:
-* A Pester being spawned instead when Chompers are killed by an arrow was originally an old placeholder thing as I didn't have any ideas for what should happen instead. But the idea of countering them with arrows was always the plan.
+* A Pester being spawned instead when Chompers are killed by an arrow was originally an old placeholder thing as the creator didn't have any ideas for what should happen instead. But the idea of countering them with arrows was always the plan.
 
 * Chomper was the first mob added that was inspired by the "Red Chompers" from the horror survival game "Darkwood". Although they don't use any sounds from the game, their design used inspiration.
 
