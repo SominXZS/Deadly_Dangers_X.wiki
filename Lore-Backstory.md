@@ -12,7 +12,7 @@ _They decided to have some fun with humanity as a twisted sort of punishment._
 
 _"God" created an army of never before seen creatures to wipe out all of humanity._
 
-_Humanity did not take it lightly and were never going to let themselves be trampled by the army of "God"._
+_Humanity did not take it lightly and were never going to let themselves be trampled._
 
 _Humanity declared it as the "War against God"._
 
